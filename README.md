@@ -1,8 +1,6 @@
 <img src='./banner.png' alt='banner'>
 
 
-<!-- ### AI & Computer Vision Engineer | Research Engineer -->
-
 ### M.S. in Computer Vision — University of Central Florida
 
 **Video Understanding · Applied Machine Learning · Research Engineering**
