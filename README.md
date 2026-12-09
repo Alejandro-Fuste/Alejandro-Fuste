@@ -1,24 +1,161 @@
-# Hi, I'm Alejandro! 👋🏼
+<img src='./banner.png' alt='banner'>
 
-<img src='./banner.gif' alt='banner'>
 
-I'm a software engineer at Revature. I'm passionate about creating technology to elevate people and make life a bit easier. Some technologies I enjoy working with include Java, Python, Javascript, MongoDB, ExpressJS, ReactJS, NodeJS, MySQL, GraphQL and Apollo Server. I graduated from the University of Central Florida, and I am a tech enthusiast & an open-source advocate. I am always open to collaborating on projects and innovative/disruptive ideas.
+### AI & Computer Vision Engineer | Research Engineer
 
-## 💻 Languages
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+M.S. in Computer Vision — University of Central Florida
 
-## 💻 Mobile Technologies
-![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=Capacitor&logoColor=white)
+**Video Understanding · Applied Machine Learning · Research Engineering**
 
-## 💻 Web Technologies
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)  ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+[LinkedIn](https://www.linkedin.com/in/alejandro-fuste) ·
+[Email](mailto:afuste7@gmail.com) ·
+[Research Showcase](https://github.com/Alejandro-Fuste/AmericanFootballDataset)
 
-## 💻 Database Technologies
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+---
 
-## 💻 Server Technologies
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql)
+## About Me
 
-##  💻 Testing Technologies
-![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+I am an AI and Computer Vision Engineer with a master's degree in
+Computer Vision and a professional background in software engineering
+and automation.
 
+My work focuses on developing computer vision systems for video
+understanding, object detection, multi-object tracking, human action
+recognition, and multimodal AI.
+
+I am currently leading independent research through Film Breakdown AI,
+developing computer vision models, scalable annotation pipelines, and
+structured research datasets for fine-grained video understanding.
+
+I am particularly interested in bridging computer vision research
+with reliable, scalable software systems.
+
+---
+
+## Featured Research — Film Breakdown AI
+
+### AmericanFootballDataset v1.0
+
+A spatiotemporal video understanding dataset developed to support
+fine-grained human action recognition, multi-object tracking,
+player-role recognition, and play understanding in American football.
+
+| Video–Annotation Pairs | Play Classes | Action Labels | Event/Outcome Labels |
+| :---: | :---: | :---: | :---: |
+| **4,080** | **32** | **72** | **9** |
+
+### Research Showcase
+
+| Run — Counter | Pass — Hitch |
+| :---: | :---: |
+| [![Counter](https://raw.githubusercontent.com/Alejandro-Fuste/AmericanFootballDataset/main/assets/Counter_1.gif)](https://vimeo.com/1252793321) | [![Hitch](https://raw.githubusercontent.com/Alejandro-Fuste/AmericanFootballDataset/main/assets/Hitch_2.gif)](https://vimeo.com/1252793320) |
+| Blocking coordination and ball-carrier actions | Receiver routes and passing actions |
+
+[Explore the Dataset & Research Showcase](https://github.com/Alejandro-Fuste/AmericanFootballDataset)
+
+*The full dataset is private. Public demonstrations illustrate
+dataset annotations and do not represent autonomous end-to-end
+model predictions.*
+
+### Dataset Engineering Pipeline
+
+```mermaid
+flowchart TD
+    A[Source Video] --> B[RT-DETR-X Detection]
+    B --> C[BoT-SORT Tracking]
+    C --> D[CVAT Tracking Annotations]
+    E[Player Roles and Key Actions] --> F[Temporal Annotation Enrichment]
+    D --> F
+    F --> G[Structured JSON Annotations]
+    G --> H[Validation and Quality Control]
+    H --> I[Annotated Video Visualizations]
+    H --> J[Video Understanding Research]
+```
+
+---
+
+## Selected Engineering Projects
+
+| Project | Description | Core Technologies |
+| --- | --- | --- |
+| [AmericanFootballDataset](https://github.com/Alejandro-Fuste/AmericanFootballDataset) | Research showcase for large-scale spatiotemporal football video understanding. | Dataset Engineering, CVAT, JSON |
+| [Play-Annotation-Generator](https://github.com/Alejandro-Fuste/Play-Annotation-Generator) | Scalable annotation pipeline integrating tracking data, player roles, and sparse action labels into dense temporal annotations. | Python, Pytest, XML, JSON |
+| [Football-Player-Tracker](https://github.com/Alejandro-Fuste/Football-Player-Tracker) | Object detection, multi-object tracking, MOT evaluation, and CVAT-compatible annotation exports. | RT-DETR-X, BoT-SORT, OpenCV |
+| [Football-Position-Inference](https://github.com/Alejandro-Fuste/Football-Position-Inference) | Structured player-role inference using spatial geometry, action semantics, and constrained optimization. | Python, OR-Tools, CP-SAT |
+| [Play-Visualizer](https://github.com/Alejandro-Fuste/Play-Visualizer) | Frame-aligned video visualization with tracking overlays, temporal actions, and automated batch rendering. | Python, OpenCV, FFmpeg |
+| [AI Visual Agent](https://github.com/Alejandro-Fuste/AI-visual-agent) | Collaborative multimodal AI application for screen understanding and desktop workflow automation. | OmniParser, LLMs, FastAPI, React |
+
+---
+
+## Selected Technical Results
+
+| Research / Engineering Area | Result |
+| --- | --- |
+| Multi-Object Tracking | 83.6% HOTA, 97.3% MOTA, and 98.5% IDF1 on a single football evaluation sequence |
+| Automated Tracking Annotation | 72 seconds for a 390-frame clip, compared with a typical 35–45-minute manual bounding-box annotation workflow |
+| Annotation Pipeline | 2.51-second median processing time across 2,009 clips |
+| Dataset Processing | 10.7 million MOT records and 204,000 action segments across 2,116 audited clips |
+| Software Validation | 220 pytest tests across 27 test files |
+| Vision-Language Models | 87% top-1 accuracy and 0.87 macro-F1 with fine-tuned CLIP on a project-specific HAR evaluation set |
+
+---
+
+## Research Interests
+
+- Video Understanding and Human Action Recognition
+- Multi-Object Tracking and Object Detection
+- Vision-Language and Multimodal Models
+- Temporal and Spatiotemporal Action Localization
+- Geometric Computer Vision and Spatial Reasoning
+- Dataset Engineering and Model Evaluation
+- Applied AI Systems
+
+---
+
+## Technical Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square)
+
+**Computer Vision & Machine Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square)
+
+**Data & Video Engineering**
+
+CVAT · Label Studio · FFmpeg · JSON · Pandas · NumPy
+
+**Software Engineering**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![Docker](https://img.shields.io/badge/Software%20Automation-475569?style=flat-square)
+
+---
+
+## Education
+
+**University of Central Florida**
+
+Master of Science in Computer Vision — May 2026
+
+---
+
+## Connect
+
+I am open to professional opportunities and research collaborations
+in artificial intelligence, computer vision, machine learning,
+video understanding, and sports technology.
+
+- [LinkedIn](https://www.linkedin.com/in/alejandro-fuste)
+- [Email](mailto:afuste7@gmail.com)
+- [Research Showcase](https://github.com/Alejandro-Fuste/AmericanFootballDataset)
